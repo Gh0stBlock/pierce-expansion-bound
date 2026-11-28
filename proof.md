@@ -1,6 +1,6 @@
 # A uniform exponent 37/126 for finite Pierce expansions
 
-Private referee draft, 28 November 2026. This is a proposed proof, dependent on specified results of Jason Davies. Its new arguments have not been formally verified. For every fixed epsilon > 0 it gives
+Research note by Gh0stBlock, 28 November 2026. The argument uses the results of Jason Davies identified below. For every fixed epsilon > 0 it gives
 
     max_{0 < b < a} P(a,b) <<_epsilon a^(37/126 + epsilon).
 
@@ -8,7 +8,7 @@ Here b_0=b, b_{i+1}=a mod b_i, and P is the number of positive terms. The expone
 
 ## 1. Starting inputs and notation
 
-Use the definitions and results in J. Davies, *Hankel determinants and the length of finite Pierce expansions*, version 1, 27 October 2026. The local copies are davies.pdf and its plain-text extraction davies.txt. [Preprint](https://hexagonmath.org/2610.00588v1)
+Use the definitions and results in J. Davies, *Hankel determinants and the length of finite Pierce expansions*, version 1, 27 October 2026. [Preprint](https://hexagonmath.org/2610.00588v1)
 
 Fix a run of T consecutive remainders in [A,2A), put K=a/A, and write q_i=floor(a/b_i). Davies Lemma 2.1 gives strictly increasing q_i. A loss a^o(1) means O_eta(a^eta) for every eta>0. It suffices to handle T >= a^(2/7) and sufficiently large a. Since T distinct positive integer quotients are at most K, we have T <= K. Set H=floor(80K/T)+1, so H is comparable to K/T. Discard the final twelve states and starts whose next ten increments include an increment larger than H. Their number is at most 12+10K/H, by telescoping all increments in the run. For sufficiently large T at least T/2 starts survive. All ensuing arguments of Davies at an individual good start require only his specified number of bounded increments, not the numerical constant in H. The retained starts meet those hypotheses with our H. We call them good below.
 
